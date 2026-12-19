@@ -1,0 +1,15 @@
+{
+  "name": "Klientské propočty",
+  "short_name": "Propočty",
+  "description": "Finanční kalkulačka pro klienty: kolik odkládat, kolik budu mít, renta, inflace, spořicí účet a splátka úvěru.",
+  "lang": "cs",
+  "start_url": "./",
+  "scope": "./",
+  "display": "minimal-ui",
+  "background_color": "#FFFFFF",
+  "theme_color": "#009FB5",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
