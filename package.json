@@ -1,0 +1,16 @@
+{
+  "name": "kalkulacka-finance-odpovedi",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Kalkulačka klientských otázek – automatické testy (stránka samotná žádné závislosti nemá).",
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "jsqr": "1.4.0",
+    "playwright": "1.63.0"
+  }
+}
